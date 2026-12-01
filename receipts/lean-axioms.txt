@@ -1,0 +1,2 @@
+'fourSimultaneousCharacters' depends on axioms: [propext]
+'exactlyFourOnIndependentCoordinates' depends on axioms: [propext]

@@ -1,0 +1,79 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\DeclareFontShape{OT1}{cmr}{m}{n}{<5><6><7><8> cmr8 <9> cmr9 <10><10.95> cmr10 <12><14.4><17.28><20.74><24.88> cmr12}{}
+\DeclareFontShape{OT1}{cmr}{bx}{n}{<5><6><7><8><9><10><10.95><12><14.4><17.28><20.74><24.88> cmbx10}{}
+\DeclareFontShape{OML}{cmm}{m}{it}{<5><6><7><8> cmmi8 <9> cmmi9 <10><10.95><12><14.4><17.28><20.74><24.88> cmmi10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<5><6><7><8> cmsy8 <9> cmsy9 <10><10.95><12><14.4><17.28><20.74><24.88> cmsy10}{}
+\newtheorem{theorem}{Theorem}
+\raggedbottom
+\title{Uniform new spectral gaps for genus-two double covers}
+\date{1 December 2026}
+\begin{document}
+\begin{abstract}
+Every closed orientable genus-two hyperbolic surface has four distinct connected double covers whose new spectral bottoms are bounded below by one absolute positive constant. A fixed character develops new spectrum tending to zero precisely when a cut piece splits.
+\end{abstract}
+\maketitle
+\section{The closed genus-two case}
+
+Hatcher and Petri ask whether, for every \(\varepsilon>0\), a nonempty open set of closed genus-two hyperbolic surfaces exists all of whose double covers have a new eigenvalue below \(\varepsilon\) \cite[Question~1.5(c)]{source}. On a connected double cover, the new spectrum is the spectrum of the Laplacian restricted to functions odd under its deck involution.
+
+\begin{theorem}
+There is \(\varepsilon_\ast>0\) such that every closed orientable genus-two hyperbolic surface has at least four distinct connected double covers over it whose new spectral bottoms are at least \(\varepsilon_\ast\).
+\end{theorem}
+
+For a fixed nonzero mod-two character along a marked degeneration, the proof also gives an exact criterion for its new spectral bottom to approach zero. This occurs precisely when the character is trivial on the image of the first homology of at least one cut piece. Compare the classical scalar spectral counting through degeneration \cite[Theorem~2.5 and Proposition~3.1]{degeneration}. The theorem concerns a positive absolute threshold. The universal \(1/4\) threshold and Question~1.6 remain open.
+
+\section{Topology of possible degenerations}
+Take any sequence \(X_n\) of closed genus-two hyperbolic surfaces. Pass to a subsequence and re-mark on a fixed oriented surface \(S\) using Deligne--Mumford compactness in its hyperbolic form. The only curves pinched are a fixed disjoint multicurve \(\mathcal C\) with essential, mutually nonparallel components, with the empty multicurve allowed. After cutting \(S\) along \(\mathcal C\), write \(S_1,\ldots,S_k\) for the compact components with boundary. In the hyperbolic limit the cut boundaries become cusps. Each resulting component has negative Euler characteristic, and these Euler characteristics sum to \(-2\), so \(k\le 2\). For the geometric compact-core form of convergence used below, see \cite[Appendix~A, Theorem~A.4]{compact}.
+
+For every \(i\), the image
+\[
+W_i=\operatorname{im}\big(H_1(S_i;\mathbf F_2)\longrightarrow H_1(S;\mathbf F_2)\big)
+\]
+is nonzero, where the map reglues the boundaries. If \(S_i\) has positive genus, choose two interior curves intersecting once. Their mod-two intersection number remains one in \(S\), so their classes there are nonzero. If \(S_i\) has genus zero it has at least three boundary circles, with a self-gluing counted twice. In the dual multigraph of the cut, each edge corresponds to one cut curve. A cut curve is separating in \(S\) if and only if its edge is a bridge: gluing every cut except that one has exactly as many components as deleting the edge. The connected dual multigraph has at most two vertices, hence at most one bridge (incident once to either endpoint). Thus a genus-zero \(S_i\) has at least one boundary whose image is nonseparating. Its class modulo two is nonzero, because some closed curve crosses it once.
+
+A connected double cover of the marked \(S\) is specified by a nonzero character \(\chi:H_1(S;\mathbf F_2)\to\mathbf F_2\). Its restriction over a connected cut piece is connected exactly when \(\chi|_{W_i}\ne0\), by the monodromy action on the two sheets. Pick \(v_i\in W_i\setminus\{0\}\). Seek \(\chi(v_i)=1\) for each \(i\). If there are two distinct vectors they are independent over \(\mathbf F_2\), so there are \(2^{4-2}=4\) solutions; if there is one or the vectors coincide, there are eight. All are nonzero. Thus at least four fixed characters yield connected covers of \textbf{every} cut piece along the selected sequence.
+
+\section{Uniform odd Poincar\'e estimate along this sequence}
+For one such fixed character, let \(Y_n\to X_n\) be its cover with the pulled-back metric. Choose a small fixed \(\delta>0\), sufficiently below the lengths of horocycles bounding disjoint cusp neighborhoods of all the limit pieces. Truncate each degenerating half collar on the base where its outer circle has length \(\delta\). The complementary compact cores, one in each cut piece, are homeomorphic to the cut pieces and converge smoothly up to the boundary, in suitable identifications, to compact truncations of the limit pieces. This is the usual collar form of Deligne--Mumford convergence: in collar coordinates the radial distance from the outer circle is \(s=R_n-r\), and \(\ell_n\cosh(R_n-s)\) tends smoothly to \(\delta e^{-s}\) on bounded \(s\), where \(\ell_n\cosh R_n=\delta\); use the compact convergence away from the cusp ends. For no pinching the entire base is the compact core. The preimage of each core is a \textbf{connected} two-sheeted compact core \(K_{i,n}\), preserved by the deck involution. Its geometry also converges smoothly, by lifting the marked core metrics to the fixed covering of the core. The complement of these cores in \(Y_n\), cut at collar midcircles, is a finite disjoint union of half collars, up to their boundaries. Each is either one sheet of the corresponding base half collar, or its connected degree-two lift.
+
+Let \(u\) be any smooth deck-odd function on \(Y_n\). It has mean zero on each \(K_{i,n}\), since the measure-preserving deck involution preserves that core and sends \(u\) to \(-u\). The Neumann Poincar\'e and Sobolev trace inequalities on smooth connected compact cores, transferred from a fixed compact limit metric using uniform equivalence, give constants independent of \(n\) such that
+\[
+\int_{K_{i,n}} |u|^2+\int_{\partial K_{i,n}} |u|^2
+\ \le\ C_i\int_{K_{i,n}}|\nabla u|^2 .
+\]
+One can transfer the mean-zero Poincar\'e bound using the variational characterization \(\min_a\int|u-a|^2\); it equals \(\int|u|^2\) for the actual core metric. For an empty boundary only the volume term is needed.
+
+To see that mass cannot hide in a growing collar, parametrize a lifted half collar by \([0,R]\times(\mathbf R/\mathbf Z)\) with metric \(dr^2+a^2\cosh^2 r\,d\theta^2\), where \(a\) is the lifted geodesic length (the base length or twice that length). Put \(w(r)=a\cosh r\); then \(a e^r/2\le w(r)\le a e^r\). For fixed \(\theta\), with \(f(r)=u(r,\theta)\), integration by parts gives, for \(I=\int_0^R e^r|f|^2\,dr\) and \(E=\int_0^R e^r|f'|^2\,dr\),
+\[
+I\le e^R|f(R)|^2+2\sqrt{IE}\le e^R|f(R)|^2+\tfrac12 I+2E.
+\]
+The term at \(r=0\) has a favorable sign, so no boundary condition is assumed there. Comparability of weights yields
+\[
+\int_0^R w |f|^2\,dr
+\le 4w(R)|f(R)|^2+8\int_0^R w|f'|^2\,dr.
+\]
+Integrate in \(\theta\) and sum over all half collars. Their outer boundary circles are boundaries of the cores and are controlled by the trace bound. Therefore for some finite \(C\) depending on the selected sequence and fixed character, but not \(n\) for all sufficiently large \(n\),
+\[
+\int_{Y_n}|u|^2\le C\int_{Y_n}|\nabla u|^2.
+\]
+The odd Rayleigh characterization gives \(\lambda_1^{\mathrm{new}}(Y_n)\ge C^{-1}\). This used no assumption on gluing twists or short-curve monodromy (both possible lift degrees were handled by the same estimate).
+
+For a uniform constant, suppose that the fourth largest new spectral bottom over the fifteen nonzero characters of some \(X_n\) tends to zero. Apply \S{}1 and \S{}2 to this sequence and its at least four fixed good characters. Taking the minimum of the four positive bounds on the selected subsequence contradicts the assumption. The resulting infimum of the fourth largest new spectral bottom over \(\mathcal M_2\) is therefore positive.
+
+\section{Exact degeneration criterion for any fixed nonzero character}
+If \(\chi|_{W_i}=0\) for some cut piece, its core lifts to two disjoint copies. Give \(u_n\) value \(+1\) and \(-1\) on those cores and value zero on other cores. Extend these constants into the corresponding half collars, tapering them to zero between radial coordinates \(1\) and \(0\) with derivative bounded by a fixed constant, and glue by zero at the midcircles. This is an odd \(H^1\) function. It has \(L^2\) norm bounded below by the core areas and energy \(O(\sum_{\gamma\in\mathcal C}\ell_n(\gamma))\), since the energy is confined to \(0\le r\le1\), with area density \(a\cosh r\). Thus \(\lambda_1^{\mathrm{new}}(Y_n)\to0\) in this case. Conversely \S{}2 gives positive liminf if every cut piece has nontrivial character. This criterion explains why at least four covers escape arbitrarily small new spectrum at every closed genus-two degeneration.
+
+\section{A degeneration with four good characters}
+
+Separate the genus-two surface along a curve \(c\) into two one-holed tori. Cut each torus along one nonseparating curve, \(a\) and \(b\) respectively. The result is two pairs of pants, with boundary lists \(a_+,a_-,c_+\) and \(b_+,b_-,c_-\). The curves \(a,b\) represent independent mod-two classes, and \(c\) represents zero. Thus each cut piece has homology image the line generated by its own nonseparating curve. Along a marked degeneration pinching these three curves, the characters that stay gapped are exactly the four taking value one on both \(a\) and \(b\). The other eleven new spectral bottoms tend to zero. This also shows that a uniform guarantee for a fifth cover is impossible.
+
+\section*{Verification and disclosure}
+The manuscript is a private candidate with AI-assisted preparation. The director's first mathematical pass and literature comparison are included with the source. The Lean file checks the count of characters jointly nonzero on one or two prescribed nonzero vectors in mod-two dimension four. Finite replays serve as diagnostics. External peer review remains pending.
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,2 @@
+Nonzero witness pairs: 225 minimum good characters: 4
+Connected dual multigraph patterns tested: 14
