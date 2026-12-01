@@ -1,12 +1,17 @@
+---
 cff-version: 1.2.0
-message: "Cite the manuscript using these details."
-title: "Uniform new spectral gaps for genus-two double covers"
+message: Cite this version of the manuscript and proof archive.
+title: Uniform new spectral gaps for genus-two double covers
 type: software
 authors:
-  - name: DannyExperiments
+- name: DannyExperiments
 preferred-citation:
   type: article
-  title: "Uniform new spectral gaps for genus-two double covers"
+  title: Uniform new spectral gaps for genus-two double covers
   authors:
-    - name: DannyExperiments
-repository-code: "https://github.com/DannyExperiments/genus-two-uniform-new-gap"
+  - name: DannyExperiments
+  doi: 10.5281/zenodo.24720063
+  year: 2026
+repository-code: https://github.com/DannyExperiments/genus-two-uniform-new-gap
+version: 1.0.0
+doi: 10.5281/zenodo.24720063
